@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="نزّل تطبيق My AI Studio لأندرويد وابدأ محادثة مع مزوّد الذكاء الاصطناعي الذي تفضّله.">
+    <meta name="theme-color" content="#0b0a12">
+    <title>My AI Studio | مساعدك الذكي</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+        background: #0b0a12;
+        color: #f7f4ff;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background:
+          radial-gradient(ellipse at 80% 10%, #47208066, transparent 42%),
+          radial-gradient(ellipse at 10% 90%, #12518a55, transparent 38%),
+          #0b0a12;
+      }
+
+      main {
+        width: min(100%, 680px);
+        padding: clamp(28px, 7vw, 64px);
+        border: 1px solid #ffffff1c;
+        border-radius: 32px;
+        background: #151321dd;
+        box-shadow: 0 24px 100px #0008;
+        text-align: center;
+      }
+
+      .mark {
+        display: grid;
+        place-items: center;
+        width: 72px;
+        height: 72px;
+        margin: 0 auto 24px;
+        border-radius: 22px;
+        background: linear-gradient(135deg, #7b2ff7, #2f9bff);
+        font-size: 34px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 8vw, 3.5rem);
+        line-height: 1.2;
+      }
+
+      p {
+        color: #c5c0d5;
+        font-size: 1.1rem;
+        line-height: 1.9;
+      }
+
+      .download {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 56px;
+        margin-top: 14px;
+        padding: 0 28px;
+        border-radius: 16px;
+        background: linear-gradient(100deg, #7b2ff7, #2f83ff);
+        color: white;
+        font-weight: 700;
+        text-decoration: none;
+        transition: transform 150ms ease, filter 150ms ease;
+      }
+
+      .download:hover {
+        transform: translateY(-2px);
+        filter: brightness(1.12);
+      }
+
+      .note {
+        margin: 28px 0 0;
+        padding-top: 20px;
+        border-top: 1px solid #ffffff1c;
+        font-size: 0.92rem;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .download { transition: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="mark" aria-hidden="true">✦</div>
+      <h1>My AI Studio</h1>
+      <p>مساعدك الذكي، في مكان واحد.<br>تطبيق عربي للمحادثة مع مزوّدي الذكاء الاصطناعي.</p>
+      <a class="download" href="./my-ai-studio.apk" download>
+        تنزيل APK لأندرويد
+      </a>
+      <p class="note">
+        أضف مفتاح API من داخل التطبيق. لا تشارك مفتاحك أو تضعه على الموقع.
+      </p>
+    </main>
+  </body>
+</html>
